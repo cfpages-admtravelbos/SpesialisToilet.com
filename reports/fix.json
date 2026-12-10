@@ -1,0 +1,9107 @@
+{
+  "site": "https://spesialistoilet.com",
+  "generated": "2026-12-10",
+  "items": [
+    {
+      "url": "/berita",
+      "score": 46,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "soft_404"
+      ]
+    },
+    {
+      "url": "/blog",
+      "score": 75,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "meta_description",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/blog/_https_/spesialistoilet.com/cubicle-phenolic-jayapura/",
+      "score": 46,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "soft_404"
+      ]
+    },
+    {
+      "url": "/blog/page/10/_https_/spesialistoilet.com/partisi-urinoir-medan/",
+      "score": 46,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "soft_404"
+      ]
+    },
+    {
+      "url": "/blog/page/10/",
+      "score": 59,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/blog/page/11/_https_/spesialistoilet.com/cubicle-phenolic-bengkulu/",
+      "score": 46,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "soft_404"
+      ]
+    },
+    {
+      "url": "/blog/page/11/",
+      "score": 59,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/blog/page/12/_https_/spesialistoilet.com/cubicle-phenolic-pati/",
+      "score": 46,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "soft_404"
+      ]
+    },
+    {
+      "url": "/blog/page/12/",
+      "score": 59,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/blog/page/13/_https_/spesialistoilet.com/partisi-urinoir-magetan/",
+      "score": 46,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "soft_404"
+      ]
+    },
+    {
+      "url": "/blog/page/13/",
+      "score": 59,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/blog/page/14/_https_/spesialistoilet.com/toilet-portable-ngawi/",
+      "score": 46,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "soft_404"
+      ]
+    },
+    {
+      "url": "/blog/page/14/",
+      "score": 59,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/blog/page/15/_https_/spesialistoilet.com/toilet-portable-banjar/",
+      "score": 46,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "soft_404"
+      ]
+    },
+    {
+      "url": "/blog/page/15/",
+      "score": 59,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/blog/page/16/_https_/spesialistoilet.com/cubicle-kantor-surabaya/",
+      "score": 46,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "soft_404"
+      ]
+    },
+    {
+      "url": "/blog/page/16/",
+      "score": 59,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/blog/page/17/_https_/spesialistoilet.com/cubicle-phenolic-pekanbaru/",
+      "score": 46,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "soft_404"
+      ]
+    },
+    {
+      "url": "/blog/page/17/",
+      "score": 59,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/blog/page/18/_https_/spesialistoilet.com/toilet-portable-mataram/",
+      "score": 46,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "soft_404"
+      ]
+    },
+    {
+      "url": "/blog/page/18/",
+      "score": 59,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/blog/page/19/_https_/spesialistoilet.com/cubicle-pvc-pekanbaru/",
+      "score": 46,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "soft_404"
+      ]
+    },
+    {
+      "url": "/blog/page/19/",
+      "score": 59,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/blog/page/2/_https_/spesialistoilet.com/cubicle-pvc-cirebon/",
+      "score": 46,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "soft_404"
+      ]
+    },
+    {
+      "url": "/blog/page/2/",
+      "score": 59,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/blog/page/20/_https_/spesialistoilet.com/toilet-portable-balikpapan/",
+      "score": 46,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "soft_404"
+      ]
+    },
+    {
+      "url": "/blog/page/20/",
+      "score": 59,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/blog/page/21/_https_/spesialistoilet.com/cubicle-masjid-mojokerto/",
+      "score": 46,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "soft_404"
+      ]
+    },
+    {
+      "url": "/blog/page/21/",
+      "score": 59,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/blog/page/22/_https_/spesialistoilet.com/cubicle-bandara-surabaya/",
+      "score": 46,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "soft_404"
+      ]
+    },
+    {
+      "url": "/blog/page/22/",
+      "score": 59,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/blog/page/23/_https_/spesialistoilet.com/partisi-urinoir-blora/",
+      "score": 46,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "soft_404"
+      ]
+    },
+    {
+      "url": "/blog/page/23/",
+      "score": 59,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/blog/page/24/_https_/spesialistoilet.com/cubicle-phenolic-sukabumi/",
+      "score": 46,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "soft_404"
+      ]
+    },
+    {
+      "url": "/blog/page/24/",
+      "score": 59,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/blog/page/25/_https_/spesialistoilet.com/cubicle-phenolic-ambon/",
+      "score": 46,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "soft_404"
+      ]
+    },
+    {
+      "url": "/blog/page/25/",
+      "score": 59,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/blog/page/26/_https_/spesialistoilet.com/partisi-urinoir-lhokseumawe/",
+      "score": 46,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "soft_404"
+      ]
+    },
+    {
+      "url": "/blog/page/26/",
+      "score": 59,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/blog/page/27/_https_/spesialistoilet.com/partisi-urinoir-jayapura/",
+      "score": 46,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "soft_404"
+      ]
+    },
+    {
+      "url": "/blog/page/27/",
+      "score": 59,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/blog/page/28/_https_/spesialistoilet.com/cubicle-hotel-lumajang/",
+      "score": 46,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "soft_404"
+      ]
+    },
+    {
+      "url": "/blog/page/28/",
+      "score": 59,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/blog/page/29/_https_/spesialistoilet.com/cubicle-phenolic-yogyakarta/",
+      "score": 46,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "soft_404"
+      ]
+    },
+    {
+      "url": "/blog/page/29/",
+      "score": 59,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/blog/page/3/_https_/spesialistoilet.com/cubicle-stasiun-pasuruan/",
+      "score": 46,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "soft_404"
+      ]
+    },
+    {
+      "url": "/blog/page/3/",
+      "score": 59,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/blog/page/30/_https_/spesialistoilet.com/cubicle-hotel-bojonegoro/",
+      "score": 46,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "soft_404"
+      ]
+    },
+    {
+      "url": "/blog/page/30/",
+      "score": 59,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/blog/page/31/_https_/spesialistoilet.com/toilet-portable-lamongan/",
+      "score": 46,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "soft_404"
+      ]
+    },
+    {
+      "url": "/blog/page/31/",
+      "score": 59,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/blog/page/32/_https_/spesialistoilet.com/partisi-urinoir-padang-sidempuan/",
+      "score": 46,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "soft_404"
+      ]
+    },
+    {
+      "url": "/blog/page/32/",
+      "score": 59,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/blog/page/33/_https_/spesialistoilet.com/cubicle-phenolic-bandar-lampung/",
+      "score": 46,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "soft_404"
+      ]
+    },
+    {
+      "url": "/blog/page/33/",
+      "score": 59,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/blog/page/34/_https_/spesialistoilet.com/cubicle-pvc-gorontalo/",
+      "score": 46,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "soft_404"
+      ]
+    },
+    {
+      "url": "/blog/page/34/",
+      "score": 59,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/blog/page/35/_https_/spesialistoilet.com/partisi-urinoir-palopo/",
+      "score": 46,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "soft_404"
+      ]
+    },
+    {
+      "url": "/blog/page/35/",
+      "score": 59,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/blog/page/36/_https_/spesialistoilet.com/toilet-portable-samarinda/",
+      "score": 46,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "soft_404"
+      ]
+    },
+    {
+      "url": "/blog/page/36/",
+      "score": 59,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/blog/page/37/_https_/spesialistoilet.com/toilet-portable-jambi/",
+      "score": 46,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "soft_404"
+      ]
+    },
+    {
+      "url": "/blog/page/37/",
+      "score": 59,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/blog/page/38/_https_/spesialistoilet.com/toilet-portable-solo/",
+      "score": 46,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "soft_404"
+      ]
+    },
+    {
+      "url": "/blog/page/38/",
+      "score": 59,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/blog/page/39/_https_/spesialistoilet.com/cubicle-pvc-mojokerto/",
+      "score": 46,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "soft_404"
+      ]
+    },
+    {
+      "url": "/blog/page/39/",
+      "score": 59,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/blog/page/4/_https_/spesialistoilet.com/cubicle-pvc-bontang/",
+      "score": 46,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "soft_404"
+      ]
+    },
+    {
+      "url": "/blog/page/4/",
+      "score": 59,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/blog/page/40/_https_/spesialistoilet.com/partisi-urinoir-tuban/",
+      "score": 46,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "soft_404"
+      ]
+    },
+    {
+      "url": "/blog/page/40/",
+      "score": 59,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/blog/page/41/_https_/spesialistoilet.com/cubicle-pvc-boyolali/",
+      "score": 46,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "soft_404"
+      ]
+    },
+    {
+      "url": "/blog/page/41/",
+      "score": 59,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/blog/page/42/_https_/spesialistoilet.com/toilet-portable-metro/",
+      "score": 46,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "soft_404"
+      ]
+    },
+    {
+      "url": "/blog/page/42/",
+      "score": 59,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/blog/page/43/_https_/spesialistoilet.com/toilet-portable-tanjungpinang/",
+      "score": 46,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "soft_404"
+      ]
+    },
+    {
+      "url": "/blog/page/43/",
+      "score": 59,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/blog/page/44/_https_/spesialistoilet.com/cubicle-masjid-nganjuk/",
+      "score": 46,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "soft_404"
+      ]
+    },
+    {
+      "url": "/blog/page/44/",
+      "score": 59,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/blog/page/45/_https_/spesialistoilet.com/partisi-urinoir-semarang/",
+      "score": 46,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "soft_404"
+      ]
+    },
+    {
+      "url": "/blog/page/45/",
+      "score": 59,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/blog/page/46/_https_/spesialistoilet.com/toilet-portable-tegal/",
+      "score": 46,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "soft_404"
+      ]
+    },
+    {
+      "url": "/blog/page/46/",
+      "score": 59,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/blog/page/47/_https_/spesialistoilet.com/cubicle-kapal-magetan/",
+      "score": 46,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "soft_404"
+      ]
+    },
+    {
+      "url": "/blog/page/47/",
+      "score": 59,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/blog/page/48/_https_/spesialistoilet.com/toilet-portable-semarang/",
+      "score": 46,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "soft_404"
+      ]
+    },
+    {
+      "url": "/blog/page/48/",
+      "score": 59,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/blog/page/49/_https_/spesialistoilet.com/cubicle-pvc-kepulauan-seribu/",
+      "score": 46,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "soft_404"
+      ]
+    },
+    {
+      "url": "/blog/page/49/",
+      "score": 59,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/blog/page/5/_https_/spesialistoilet.com/cubicle-pvc-batang/",
+      "score": 46,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "soft_404"
+      ]
+    },
+    {
+      "url": "/blog/page/5/",
+      "score": 59,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/blog/page/50/_https_/spesialistoilet.com/cubicle-masjid-sidoarjo/",
+      "score": 46,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "soft_404"
+      ]
+    },
+    {
+      "url": "/blog/page/50/",
+      "score": 59,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/blog/page/51/_https_/spesialistoilet.com/toilet-portable-palu/",
+      "score": 46,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "soft_404"
+      ]
+    },
+    {
+      "url": "/blog/page/51/",
+      "score": 59,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/blog/page/52/_https_/spesialistoilet.com/cubicle-sekolah-gresik/",
+      "score": 46,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "soft_404"
+      ]
+    },
+    {
+      "url": "/blog/page/52/",
+      "score": 59,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/blog/page/53/_https_/spesialistoilet.com/cubicle-phenolic-ngawi/",
+      "score": 46,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "soft_404"
+      ]
+    },
+    {
+      "url": "/blog/page/53/",
+      "score": 59,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/blog/page/54/_https_/spesialistoilet.com/partisi-urinoir-pacitan/",
+      "score": 46,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "soft_404"
+      ]
+    },
+    {
+      "url": "/blog/page/54/",
+      "score": 59,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/blog/page/55/_https_/spesialistoilet.com/partisi-urinoir-binjai/",
+      "score": 46,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "soft_404"
+      ]
+    },
+    {
+      "url": "/blog/page/55/",
+      "score": 59,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/blog/page/6/_https_/spesialistoilet.com/cubicle-stasiun-sidoarjo/",
+      "score": 46,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "soft_404"
+      ]
+    },
+    {
+      "url": "/blog/page/6/",
+      "score": 59,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/blog/page/7/_https_/spesialistoilet.com/cubicle-pvc-bogor/",
+      "score": 46,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "soft_404"
+      ]
+    },
+    {
+      "url": "/blog/page/7/",
+      "score": 59,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/blog/page/8/_https_/spesialistoilet.com/cubicle-kantor-madiun/",
+      "score": 46,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "soft_404"
+      ]
+    },
+    {
+      "url": "/blog/page/8/",
+      "score": 59,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/blog/page/9/_https_/spesialistoilet.com/cubicle-phenolic-tasikmalaya/",
+      "score": 46,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "soft_404"
+      ]
+    },
+    {
+      "url": "/blog/page/9/",
+      "score": 59,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/category/cubicle-toilet/phenolic/feed/",
+      "score": 57,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/category/cubicle-toilet/phenolic/",
+      "score": 75,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "meta_description",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/category/cubicle-toilet/phenolic/page/10/",
+      "score": 59,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/category/cubicle-toilet/phenolic/page/11/",
+      "score": 59,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/category/cubicle-toilet/phenolic/page/2/",
+      "score": 59,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/category/cubicle-toilet/phenolic/page/3/",
+      "score": 59,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/category/cubicle-toilet/phenolic/page/4/",
+      "score": 59,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/category/cubicle-toilet/phenolic/page/5/",
+      "score": 59,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/category/cubicle-toilet/phenolic/page/6/",
+      "score": 59,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/category/cubicle-toilet/phenolic/page/7/",
+      "score": 59,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/category/cubicle-toilet/phenolic/page/8/",
+      "score": 59,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/category/cubicle-toilet/phenolic/page/9/",
+      "score": 59,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/category/cubicle-toilet/pvc/feed/",
+      "score": 57,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/category/cubicle-toilet/pvc/",
+      "score": 75,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "meta_description",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/category/cubicle-toilet/pvc/page/10/",
+      "score": 59,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/category/cubicle-toilet/pvc/page/11/",
+      "score": 59,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/category/cubicle-toilet/pvc/page/2/",
+      "score": 59,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/category/cubicle-toilet/pvc/page/3/",
+      "score": 59,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/category/cubicle-toilet/pvc/page/4/",
+      "score": 59,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/category/cubicle-toilet/pvc/page/5/",
+      "score": 59,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/category/cubicle-toilet/pvc/page/6/",
+      "score": 59,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/category/cubicle-toilet/pvc/page/7/",
+      "score": 59,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/category/cubicle-toilet/pvc/page/8/",
+      "score": 59,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/category/cubicle-toilet/pvc/page/9/",
+      "score": 59,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/category/kontraktor/bandara/feed/",
+      "score": 57,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/category/kontraktor/bandara/",
+      "score": 75,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "meta_description",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/category/kontraktor/bandara/page/2/",
+      "score": 59,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/category/kontraktor/hotel/feed/",
+      "score": 57,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/category/kontraktor/hotel/",
+      "score": 75,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "meta_description",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/category/kontraktor/hotel/page/2/",
+      "score": 59,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/category/kontraktor/kantor/feed/",
+      "score": 57,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/category/kontraktor/kantor/",
+      "score": 75,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "meta_description",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/category/kontraktor/kantor/page/2/",
+      "score": 59,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/category/kontraktor/kapal/feed/",
+      "score": 57,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/category/kontraktor/kapal/",
+      "score": 75,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "meta_description",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/category/kontraktor/kapal/page/2/",
+      "score": 59,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/category/kontraktor/masjid-kontraktor/feed/",
+      "score": 57,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/category/kontraktor/masjid-kontraktor/",
+      "score": 75,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "meta_description",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/category/kontraktor/masjid-kontraktor/page/2/",
+      "score": 59,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/category/kontraktor/sekolah/feed/",
+      "score": 57,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/category/kontraktor/sekolah/",
+      "score": 75,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "meta_description",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/category/kontraktor/sekolah/page/2/",
+      "score": 59,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/category/kontraktor/stasiun/feed/",
+      "score": 57,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/category/kontraktor/stasiun/",
+      "score": 75,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "meta_description",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/category/kontraktor/stasiun/page/2/",
+      "score": 59,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/category/partisi-urinoir/feed/",
+      "score": 57,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/category/partisi-urinoir/",
+      "score": 75,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "meta_description",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/category/partisi-urinoir/page/10/",
+      "score": 59,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/category/partisi-urinoir/page/11/",
+      "score": 59,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/category/partisi-urinoir/page/2/",
+      "score": 59,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/category/partisi-urinoir/page/3/",
+      "score": 59,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/category/partisi-urinoir/page/4/",
+      "score": 59,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/category/partisi-urinoir/page/5/",
+      "score": 59,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/category/partisi-urinoir/page/6/",
+      "score": 59,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/category/partisi-urinoir/page/7/",
+      "score": 59,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/category/partisi-urinoir/page/8/",
+      "score": 59,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/category/partisi-urinoir/page/9/",
+      "score": 59,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/category/toilet-portable/feed/",
+      "score": 57,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/category/toilet-portable/",
+      "score": 75,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "meta_description",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/category/toilet-portable/page/10/",
+      "score": 59,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/category/toilet-portable/page/11/",
+      "score": 59,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/category/toilet-portable/page/2/",
+      "score": 59,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/category/toilet-portable/page/3/",
+      "score": 59,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/category/toilet-portable/page/4/",
+      "score": 59,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/category/toilet-portable/page/5/",
+      "score": 59,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/category/toilet-portable/page/6/",
+      "score": 59,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/category/toilet-portable/page/7/",
+      "score": 59,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/category/toilet-portable/page/8/",
+      "score": 59,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/category/toilet-portable/page/9/",
+      "score": 59,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/comments/feed/",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/cubicle-bandara-batu",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-bandara-blitar",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-bandara-bojonegoro",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-bandara-gresik",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-bandara-kediri",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-bandara-lamongan",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-bandara-lumajang",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-bandara-madiun",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-bandara-magetan",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-bandara-malang",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-bandara-mojokerto",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-bandara-nganjuk",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-bandara-ngawi",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-bandara-pacitan",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-bandara-pasuruan",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-bandara-probolinggo",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-bandara-sidoarjo",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-bandara-surabaya",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-bandara-tuban",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-hotel-batu",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-hotel-blitar",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-hotel-bojonegoro",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-hotel-gresik",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-hotel-kediri",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-hotel-lamongan",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-hotel-lumajang",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-hotel-madiun",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-hotel-magetan",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-hotel-malang",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-hotel-mojokerto",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-hotel-nganjuk",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-hotel-ngawi",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-hotel-pacitan",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-hotel-pasuruan",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-hotel-probolinggo",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-hotel-sidoarjo",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-hotel-surabaya",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-hotel-tuban",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-kantor-batu",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-kantor-blitar",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-kantor-bojonegoro",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-kantor-gresik",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-kantor-kediri",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-kantor-lamongan",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-kantor-lumajang",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-kantor-madiun",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-kantor-magetan",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-kantor-malang",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-kantor-mojokerto",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-kantor-nganjuk",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-kantor-ngawi",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-kantor-pacitan",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-kantor-pasuruan",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-kantor-probolinggo",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-kantor-sidoarjo",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-kantor-surabaya",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-kantor-tuban",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-kapal-batu",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-kapal-blitar",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-kapal-bojonegoro",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-kapal-gresik",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-kapal-kediri",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-kapal-lamongan",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-kapal-lumajang",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-kapal-madiun",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-kapal-magetan",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-kapal-malang",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-kapal-mojokerto",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-kapal-nganjuk",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-kapal-ngawi",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-kapal-pacitan",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-kapal-pasuruan",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-kapal-probolinggo",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-kapal-sidoarjo",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-kapal-surabaya",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-kapal-tuban",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-masjid-batu",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-masjid-blitar",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-masjid-bojonegoro",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-masjid-gresik",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-masjid-kediri",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-masjid-lamongan",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-masjid-lumajang",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-masjid-madiun",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-masjid-magetan",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-masjid-malang",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-masjid-mojokerto",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-masjid-nganjuk",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-masjid-ngawi",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-masjid-pacitan",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-masjid-pasuruan",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-masjid-probolinggo",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-masjid-sidoarjo",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-masjid-surabaya",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-masjid-tuban",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-phenolic-ambon",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-phenolic-balikpapan",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-phenolic-banda-aceh",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-phenolic-bandar-lampung",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-phenolic-bandung",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-phenolic-banjar",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-phenolic-banjarbaru",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-phenolic-banjarmasin",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-phenolic-batam",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-phenolic-batang",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-phenolic-batu",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-phenolic-bau-bau",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-phenolic-bekasi",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-phenolic-bengkulu",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-phenolic-bima",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-phenolic-binjai",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-phenolic-bitung",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-phenolic-blitar",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-phenolic-blora",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-phenolic-bogor",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-phenolic-bojonegoro",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-phenolic-bontang",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-phenolic-boyolali",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-phenolic-brebes",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-phenolic-bukit-tinggi",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-phenolic-cilacap",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-phenolic-cilegon",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-phenolic-cimahi",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-phenolic-cirebon",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-phenolic-denpasar",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-phenolic-depok",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-phenolic-dumai",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-phenolic-gorontalo",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-phenolic-gresik",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-phenolic-jakarta-barat",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-phenolic-jakarta-pusat",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-phenolic-jakarta-selatan",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-phenolic-jakarta-timur",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-phenolic-jakarta-utara",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-phenolic-jambi",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-phenolic-jayapura",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-phenolic-jepara",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-phenolic-kediri",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-phenolic-kepulauan-seribu",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-phenolic-kudus",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-phenolic-kupang",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-phenolic-lamongan",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-phenolic-langsa",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-phenolic-lhokseumawe",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-phenolic-lubuklinggau",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-phenolic-lumajang",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-phenolic-madiun",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-phenolic-magelang",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-phenolic-magetan",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-phenolic-makassar",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-phenolic-malang",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-phenolic-manado",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-phenolic-mataram",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-phenolic-medan",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-phenolic-metro",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-phenolic-mojokerto",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-phenolic-nganjuk",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-phenolic-ngawi",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-phenolic-pacitan",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-phenolic-padang-sidempuan",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-phenolic-padang",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-phenolic-palangkaraya",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-phenolic-palembang",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-phenolic-palopo",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-phenolic-palu",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-phenolic-pangkalpinang",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-phenolic-parepare",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-phenolic-pasuruan",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-phenolic-pati",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-phenolic-pekalongan",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-phenolic-pekanbaru",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-phenolic-pematangsiantar",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-phenolic-pontianak",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-phenolic-prabumulih",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-phenolic-probolinggo",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-phenolic-salatiga",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-phenolic-samarinda",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-phenolic-semarang",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-phenolic-serang",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-phenolic-sidoarjo",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-phenolic-singkawang",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-phenolic-solo",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-phenolic-sorong",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-phenolic-sukabumi",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-phenolic-surabaya",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-phenolic-surakarta",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-phenolic-tangerang-selatan",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-phenolic-tangerang",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-phenolic-tanjungbalai",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-phenolic-tanjungpinang",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-phenolic-tarakan",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-phenolic-tasikmalaya",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-phenolic-tebingtinggi",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-phenolic-tegal",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-phenolic-ternate",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-phenolic-tuban",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-phenolic-yogyakarta",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-pvc-ambon",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-pvc-balikpapan",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-pvc-banda-aceh",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-pvc-bandar-lampung",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-pvc-bandung",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-pvc-banjar",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-pvc-banjarbaru",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-pvc-banjarmasin",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-pvc-batam",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-pvc-batang",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-pvc-batu",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-pvc-bau-bau",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-pvc-bekasi",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-pvc-bengkulu",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-pvc-bima",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-pvc-binjai",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-pvc-bitung",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-pvc-blitar",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-pvc-blora",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-pvc-bogor",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-pvc-bojonegoro",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-pvc-bontang",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-pvc-boyolali",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-pvc-brebes",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-pvc-bukit-tinggi",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-pvc-cilacap",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-pvc-cilegon",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-pvc-cimahi",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-pvc-cirebon",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-pvc-denpasar",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-pvc-depok",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-pvc-dumai",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-pvc-gorontalo",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-pvc-gresik",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-pvc-jakarta-barat",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-pvc-jakarta-pusat",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-pvc-jakarta-selatan",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-pvc-jakarta-timur",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-pvc-jakarta-utara",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-pvc-jambi",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-pvc-jayapura",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-pvc-jepara",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-pvc-kediri",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-pvc-kepulauan-seribu",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-pvc-kudus",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-pvc-kupang",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-pvc-lamongan",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-pvc-langsa",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-pvc-lhokseumawe",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-pvc-lubuklinggau",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-pvc-lumajang",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-pvc-madiun",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-pvc-magelang",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-pvc-magetan",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-pvc-makassar",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-pvc-malang",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-pvc-manado",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-pvc-mataram",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-pvc-medan",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-pvc-metro",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-pvc-mojokerto",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-pvc-nganjuk",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-pvc-ngawi",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-pvc-pacitan",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-pvc-padang-sidempuan",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-pvc-padang",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-pvc-palangkaraya",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-pvc-palembang",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-pvc-palopo",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-pvc-palu",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-pvc-pangkalpinang",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-pvc-parepare",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-pvc-pasuruan",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-pvc-pati",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-pvc-pekalongan",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-pvc-pekanbaru",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-pvc-pematangsiantar",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-pvc-pontianak",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-pvc-prabumulih",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-pvc-probolinggo",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-pvc-salatiga",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-pvc-samarinda",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-pvc-semarang",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-pvc-serang",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-pvc-sidoarjo",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-pvc-singkawang",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-pvc-solo",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-pvc-sorong",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-pvc-sukabumi",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-pvc-surabaya",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-pvc-surakarta",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-pvc-tangerang-selatan",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-pvc-tangerang",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-pvc-tanjungbalai",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-pvc-tanjungpinang",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-pvc-tarakan",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-pvc-tasikmalaya",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-pvc-tebingtinggi",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-pvc-tegal",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-pvc-ternate",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-pvc-tuban",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-pvc-yogyakarta",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-sekolah-batu",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-sekolah-blitar",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-sekolah-bojonegoro",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-sekolah-gresik",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-sekolah-kediri",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-sekolah-lamongan",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-sekolah-lumajang",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-sekolah-madiun",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-sekolah-magetan",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-sekolah-malang",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-sekolah-mojokerto",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-sekolah-nganjuk",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-sekolah-ngawi",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-sekolah-pacitan",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-sekolah-pasuruan",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-sekolah-probolinggo",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-sekolah-sidoarjo",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-sekolah-surabaya",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-sekolah-tuban",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-stasiun-batu",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-stasiun-blitar",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-stasiun-bojonegoro",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-stasiun-gresik",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-stasiun-kediri",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-stasiun-lamongan",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-stasiun-lumajang",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-stasiun-madiun",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-stasiun-magetan",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-stasiun-malang",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-stasiun-mojokerto",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-stasiun-nganjuk",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-stasiun-ngawi",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-stasiun-pacitan",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-stasiun-pasuruan",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-stasiun-probolinggo",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-stasiun-sidoarjo",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-stasiun-surabaya",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle-stasiun-tuban",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/cubicle",
+      "score": 68,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/cubicle/phenolic/",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/cubicle/pvc/",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/cubicle/tipe/premium",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/cubicle/tipe/premium/",
+      "score": 62,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/cubicle/tipe/single-door",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/cubicle/tipe/single-door/",
+      "score": 62,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/cubicle/tipe/standar",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/cubicle/tipe/standar/",
+      "score": 62,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/cubicle/tipe/two-tone",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/cubicle/tipe/two-tone/",
+      "score": 62,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/feed",
+      "score": 57,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/",
+      "score": 82,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/kontak-kami",
+      "score": 80,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title"
+      ]
+    },
+    {
+      "url": "/manajer/anthock-7155-spesialistoiletcom/",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/manajer/umar-7255-spesialistoiletcom/",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/movable/caravan",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/movable/caravan/",
+      "score": 62,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/movable/container",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/movable/container/",
+      "score": 62,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/movable/mobile/",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/partisi-urinoir-ambon",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/partisi-urinoir-balikpapan",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/partisi-urinoir-banda-aceh",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/partisi-urinoir-bandar-lampung",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/partisi-urinoir-bandung",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/partisi-urinoir-banjar",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/partisi-urinoir-banjarbaru",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/partisi-urinoir-banjarmasin",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/partisi-urinoir-batam",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/partisi-urinoir-batang",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/partisi-urinoir-batu",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/partisi-urinoir-bau-bau",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/partisi-urinoir-bekasi",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/partisi-urinoir-bengkulu",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/partisi-urinoir-bima",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/partisi-urinoir-binjai",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/partisi-urinoir-bitung",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/partisi-urinoir-blitar",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/partisi-urinoir-blora",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/partisi-urinoir-bogor",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/partisi-urinoir-bojonegoro",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/partisi-urinoir-bontang",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/partisi-urinoir-boyolali",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/partisi-urinoir-brebes",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/partisi-urinoir-bukit-tinggi",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/partisi-urinoir-cilacap",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/partisi-urinoir-cilegon",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/partisi-urinoir-cimahi",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/partisi-urinoir-cirebon",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/partisi-urinoir-denpasar",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/partisi-urinoir-depok",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/partisi-urinoir-dumai",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/partisi-urinoir-gorontalo",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/partisi-urinoir-gresik",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/partisi-urinoir-jakarta-barat",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/partisi-urinoir-jakarta-pusat",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/partisi-urinoir-jakarta-selatan",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/partisi-urinoir-jakarta-timur",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/partisi-urinoir-jakarta-utara",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/partisi-urinoir-jambi",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/partisi-urinoir-jayapura",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/partisi-urinoir-jepara",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/partisi-urinoir-kediri",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/partisi-urinoir-kepulauan-seribu",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/partisi-urinoir-kudus",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/partisi-urinoir-kupang",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/partisi-urinoir-lamongan",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/partisi-urinoir-langsa",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/partisi-urinoir-lhokseumawe",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/partisi-urinoir-lubuklinggau",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/partisi-urinoir-lumajang",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/partisi-urinoir-madiun",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/partisi-urinoir-magelang",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/partisi-urinoir-magetan",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/partisi-urinoir-makassar",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/partisi-urinoir-malang",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/partisi-urinoir-manado",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/partisi-urinoir-mataram",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/partisi-urinoir-medan",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/partisi-urinoir-metro",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/partisi-urinoir-mojokerto",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/partisi-urinoir-nganjuk",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/partisi-urinoir-ngawi",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/partisi-urinoir-pacitan",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/partisi-urinoir-padang-sidempuan",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/partisi-urinoir-padang",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/partisi-urinoir-palangkaraya",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/partisi-urinoir-palembang",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/partisi-urinoir-palopo",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/partisi-urinoir-palu",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/partisi-urinoir-pangkalpinang",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/partisi-urinoir-parepare",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/partisi-urinoir-pasuruan",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/partisi-urinoir-pati",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/partisi-urinoir-pekalongan",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/partisi-urinoir-pekanbaru",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/partisi-urinoir-pematangsiantar",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/partisi-urinoir-pontianak",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/partisi-urinoir-prabumulih",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/partisi-urinoir-probolinggo",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/partisi-urinoir-salatiga",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/partisi-urinoir-samarinda",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/partisi-urinoir-semarang",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/partisi-urinoir-serang",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/partisi-urinoir-sidoarjo",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/partisi-urinoir-singkawang",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/partisi-urinoir-solo",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/partisi-urinoir-sorong",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/partisi-urinoir-sukabumi",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/partisi-urinoir-surabaya",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/partisi-urinoir-surakarta",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/partisi-urinoir-tangerang-selatan",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/partisi-urinoir-tangerang",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/partisi-urinoir-tanjungbalai",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/partisi-urinoir-tanjungpinang",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/partisi-urinoir-tarakan",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/partisi-urinoir-tasikmalaya",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/partisi-urinoir-tebingtinggi",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/partisi-urinoir-tegal",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/partisi-urinoir-ternate",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/partisi-urinoir-tuban",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/partisi-urinoir-yogyakarta",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/pembatas-urinoir",
+      "score": 80,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title"
+      ]
+    },
+    {
+      "url": "/portable",
+      "score": 84,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap"
+      ]
+    },
+    {
+      "url": "/portable/couple",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/portable/couple/",
+      "score": 62,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/portable/emergency",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/portable/emergency/",
+      "score": 62,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/portable/low-price",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/portable/low-price/",
+      "score": 62,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/portable/premium",
+      "score": 68,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "near_duplicate",
+        "title"
+      ]
+    },
+    {
+      "url": "/portable/premium/",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/portable/standard",
+      "score": 66,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "near_duplicate",
+        "title",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/portable/standard/",
+      "score": 62,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/privacy-policy",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/public-toilet",
+      "score": 82,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/public-toilet/couple-center",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/public-toilet/couple-center/",
+      "score": 62,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/public-toilet/couple-side",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/public-toilet/couple-side/",
+      "score": 62,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/public-toilet/dual-exotic",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/public-toilet/dual-exotic/",
+      "score": 62,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/public-toilet/single-twin",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/public-toilet/single-twin/",
+      "score": 62,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/tentang-kami",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/terms-and-conditions",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/toilet-portable-ambon",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/toilet-portable-balikpapan",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/toilet-portable-banda-aceh",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/toilet-portable-bandar-lampung",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/toilet-portable-bandung",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/toilet-portable-banjar",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/toilet-portable-banjarbaru",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/toilet-portable-banjarmasin",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/toilet-portable-batam",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/toilet-portable-batang",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/toilet-portable-batu",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/toilet-portable-bau-bau",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/toilet-portable-bekasi",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/toilet-portable-bengkulu",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/toilet-portable-bima",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/toilet-portable-binjai",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/toilet-portable-bitung",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/toilet-portable-blitar",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/toilet-portable-blora",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/toilet-portable-bogor",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/toilet-portable-bojonegoro",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/toilet-portable-bontang",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/toilet-portable-boyolali",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/toilet-portable-brebes",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/toilet-portable-bukit-tinggi",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/toilet-portable-cilacap",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/toilet-portable-cilegon",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/toilet-portable-cimahi",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/toilet-portable-cirebon",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/toilet-portable-denpasar",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/toilet-portable-depok",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/toilet-portable-dumai",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/toilet-portable-gorontalo",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/toilet-portable-gresik",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/toilet-portable-jakarta-barat",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/toilet-portable-jakarta-pusat",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/toilet-portable-jakarta-selatan",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/toilet-portable-jakarta-timur",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/toilet-portable-jakarta-utara",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/toilet-portable-jambi",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/toilet-portable-jayapura",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/toilet-portable-jepara",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/toilet-portable-kediri",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/toilet-portable-kepulauan-seribu",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/toilet-portable-kudus",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/toilet-portable-kupang",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/toilet-portable-lamongan",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/toilet-portable-langsa",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/toilet-portable-lhokseumawe",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/toilet-portable-lubuklinggau",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/toilet-portable-lumajang",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/toilet-portable-madiun",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/toilet-portable-magelang",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/toilet-portable-magetan",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/toilet-portable-makassar",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/toilet-portable-malang",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/toilet-portable-manado",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/toilet-portable-mataram",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/toilet-portable-medan",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/toilet-portable-metro",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/toilet-portable-mojokerto",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/toilet-portable-nganjuk",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/toilet-portable-ngawi",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/toilet-portable-pacitan",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/toilet-portable-padang-sidempuan",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/toilet-portable-padang",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/toilet-portable-palangkaraya",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/toilet-portable-palembang",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/toilet-portable-palopo",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/toilet-portable-palu",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/toilet-portable-pangkalpinang",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/toilet-portable-parepare",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/toilet-portable-pasuruan",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/toilet-portable-pati",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/toilet-portable-pekalongan",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/toilet-portable-pekanbaru",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/toilet-portable-pematangsiantar",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/toilet-portable-pontianak",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/toilet-portable-prabumulih",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/toilet-portable-probolinggo",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/toilet-portable-salatiga",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/toilet-portable-samarinda",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/toilet-portable-semarang",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/toilet-portable-serang",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/toilet-portable-sidoarjo",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/toilet-portable-singkawang",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/toilet-portable-solo",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/toilet-portable-sorong",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/toilet-portable-sukabumi",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/toilet-portable-surabaya",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/toilet-portable-surakarta",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/toilet-portable-tangerang-selatan",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/toilet-portable-tangerang",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/toilet-portable-tanjungbalai",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/toilet-portable-tanjungpinang",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/toilet-portable-tarakan",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/toilet-portable-tasikmalaya",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/toilet-portable-tebingtinggi",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/toilet-portable-tegal",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/toilet-portable-ternate",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/toilet-portable-tuban",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/toilet-portable-yogyakarta",
+      "score": 78,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/warna-phenolic",
+      "score": 80,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title"
+      ]
+    },
+    {
+      "url": "/warna-pvc",
+      "score": 80,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title"
+      ]
+    },
+    {
+      "url": "/whatsapp/anthock-spesialistoiletcom/",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/whatsapp/umar-spesialistoiletcom/",
+      "score": 68,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    }
+  ]
+}
